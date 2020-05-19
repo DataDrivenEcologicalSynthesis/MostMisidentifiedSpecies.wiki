@@ -1,5 +1,7 @@
 **Some interesting or otherwise useful resources for this project**
 
+[Identification Quality Experiment - Abstract](https://www.inaturalist.org/pages/identification_quality_experiment)
+
 [Identification Quality Experiment](https://www.inaturalist.org/posts/10016-identification-quality-experiment-update)
 
 [Identification Quality on iNaturalist](https://forum.inaturalist.org/t/identification-quality-on-inaturalist/7507)
