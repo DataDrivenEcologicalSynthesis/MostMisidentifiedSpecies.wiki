@@ -1,5 +1,3 @@
-Welcome to the MostMisidentifiedSpecies wiki!
-
 This roadmap is a guide to plan our project, setting milestones and deadlines, in order to keep things organized.
 
 **Milestone: Refine the question**
