@@ -5,3 +5,5 @@
 [iNaturalist Help Page](https://www.inaturalist.org/pages/help#quality)
 
 [iNaturalist API Docs](https://api.inaturalist.org/v1/docs/)
+
+[iNaturalist API Reference](https://www.inaturalist.org/pages/api+reference)
