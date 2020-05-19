@@ -4,6 +4,7 @@ This roadmap is a guide to plan our project, setting milestones and deadlines, i
 What are the most commonly misidentified species in iNaturalist database?
 Which iNaturalist database?
 How do we identify the misidentified species?
+What is a misidentification? What is an accurate identification?
 Who misidentifies: users or AI?
 Should we exclude bad quality pictures (low lighting, blurry, too zoomed in) ?
 Why misidentified species can cause problems
