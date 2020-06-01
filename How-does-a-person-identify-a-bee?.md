@@ -18,8 +18,8 @@
 Sources: 
 
 These are less formal/academic sources, but are probably better geared for understanding citizen science/how the lay person approaches identification problems.
-https://www.honeybeesuite.com/identify-a-honey-bee/
-https://www.honeybeesuite.com/whos-that-pollinating-my-garden/
+- https://www.honeybeesuite.com/identify-a-honey-bee/
+- https://www.honeybeesuite.com/whos-that-pollinating-my-garden/
 
 
 
