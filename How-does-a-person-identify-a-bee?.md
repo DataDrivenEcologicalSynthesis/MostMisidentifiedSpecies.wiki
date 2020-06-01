@@ -1,4 +1,4 @@
-**Factors that can affect what bees a person identifies**
+**Factors that can affect identification**
 
 - Foraging time and place --> the distance which bees travel to forage differs from species to species. Time of day impacts when some bees forage as well.
 
