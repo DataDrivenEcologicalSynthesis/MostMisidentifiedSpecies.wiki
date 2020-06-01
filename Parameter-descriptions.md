@@ -7,8 +7,8 @@
 
 ## User Information ##
 I think user information is important data to see if the skill of the observer (proxy by id count and observation count??) is likely to affect the misidentification of bees<br>
-**user_id**
-**user.identificationscount**: not referenced in the API or the iNatTools R script
+**user_id**<br>
+**user.identificationscount**: not referenced in the API or the iNatTools R script <br>
 **user.observationscount**: not referenced in the API or the iNatTools R script
 
 ## Observation Information ##
