@@ -6,10 +6,21 @@
 
 - Other bee-like insects --> drone flies and wasps can look very similar to bees. Male bees, cuckoo bees, and _Hyleaus_ do not collect pollen, so it is possible to confuse these.
 
-- 
+**How to identify a bee**
+
+- General rule : Need at least two traits to make an identification
+
+- For some species, dichotomous keys are gender specific. So, sex determination must be made first.
+ 
 
 
 
-Sources: https://www.honeybeesuite.com/whos-that-pollinating-my-garden/
+Sources: 
+
+These are less formal/academic sources, but are probably better geared for understanding citizen science/how the lay person approaches identification problems.
+https://www.honeybeesuite.com/identify-a-honey-bee/
+https://www.honeybeesuite.com/whos-that-pollinating-my-garden/
+
+
 
 
