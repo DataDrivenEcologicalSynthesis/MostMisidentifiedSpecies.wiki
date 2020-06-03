@@ -7,7 +7,7 @@
 
 ## User Information ##
 I think user information is important data to see if the skill of the observer (proxy by id count and observation count??) is likely to affect the misidentification of bees<br>
-**user_id**<br>
+**user_id** : does it matter who the user is (i.e. a beekeeper vs average person vs bee researcher)? would we be able to find this type of info? should we just use user ranking/experience metrics?<br>
 **user.identificationscount**: not referenced in the API or the iNatTools R script - believed to be the number of identifications a user has made<br>
 **user.observationscount**: not referenced in the API or the iNatTools R script - believed to be the number of observations a user has made<br>
 
